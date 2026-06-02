@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Azlaanops | AI Automation Agency</title>
+  <style>
+    :root {
+      --background: #020817;
+      --foreground: #f8fafc;
+      --muted: #94a3b8;
+      --card: #0f172a;
+      --border: #1e293b;
+      --primary: #8b5cf6;
+      --primary-foreground: #ffffff;
+      --radius: 16px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, rgba(139, 92, 246, 0.18), transparent 35%), var(--background);
+      color: var(--foreground);
+      line-height: 1.6;
+    }
+
+    .container {
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+
+    section { padding: 80px 0; }
+
+    .hero {
+      min-height: 100vh;
+      display: grid;
+      align-items: center;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid var(--border);
+      background: rgba(15, 23, 42, 0.7);
+      color: var(--muted);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    h1, h2, h3 {
+      margin: 0 0 20px;
+      line-height: 1.1;
+      letter-spacing: -0.04em;
+    }
+
+    h1 { font-size: clamp(42px, 7vw, 76px); }
+    h2 { font-size: clamp(32px, 5vw, 52px); }
+    h3 { font-size: 22px; }
+
+    p {
+      color: var(--muted);
+      font-size: 18px;
+      margin: 0 0 28px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--primary);
+      color: var(--primary-foreground);
+      padding: 12px 20px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 600;
+      border: 1px solid transparent;
+    }
+
+    .button:hover { opacity: 0.92; }
+
+    .card {
+      background: rgba(15, 23, 42, 0.78);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.25);
+    }
+
+    .video-placeholder {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border: 1px dashed rgba(248, 250, 252, 0.35);
+      border-radius: var(--radius);
+      display: grid;
+      place-items: center;
+      color: var(--muted);
+      background: rgba(2, 8, 23, 0.55);
+      text-align: center;
+      padding: 24px;
+    }
+
+    .problem-list,
+    .solution-grid {
+      display: grid;
+      gap: 16px;
+      margin-top: 28px;
+    }
+
+    .problem-item,
+    .solution-card {
+      padding: 18px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: rgba(15, 23, 42, 0.55);
+      color: var(--foreground);
+    }
+
+    .solution-grid {
+      grid-template-columns: 1fr 1fr;
+      text-align: left;
+      margin-bottom: 32px;
+    }
+
+    .solution-card ul {
+      margin: 0;
+      padding-left: 20px;
+      color: var(--muted);
+    }
+
+    .solution-card li { margin-bottom: 8px; }
+
+    .center {
+      max-width: 860px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .calendly-wrap {
+      overflow: hidden;
+      border-radius: var(--radius);
+      min-height: 720px;
+      background: #ffffff;
+    }
+
+    .calendly-inline-widget {
+      min-width: 320px;
+      height: 720px;
+    }
+
+    footer {
+      padding: 32px 0;
+      color: var(--muted);
+      text-align: center;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 800px) {
+      section { padding: 56px 0; }
+      .grid, .solution-grid { grid-template-columns: 1fr; }
+      .hero { min-height: auto; }
+    }
+  </style>
+</head>
+<body>
+  <!-- SECTION 1: HERO -->
+  <section class="hero">
+    <div class="container grid">
+      <div>
+        <div class="badge">Azlaanops · AI Automation + Transcription Systems</div>
+        <h1>Automate repetitive work and turn conversations into action.</h1>
+        <p>
+          Azlaanops helps businesses save time with AI workflows, smart automations, and transcription systems that turn meetings, calls, podcasts, and videos into summaries, tasks, and searchable knowledge.
+        </p>
+        <a class="button" href="#solution">Book a free strategy call</a>
+      </div>
+
+      <div class="card">
+        <div class="video-placeholder">
+          <div>
+            <strong>YouTube Video Placeholder</strong><br />
+            Replace this with a short intro video explaining Azlaanops.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: PROBLEM -->
+  <section>
+    <div class="container center">
+      <h2>Manual work is slowing your business down.</h2>
+      <p>
+        Your team should not be wasting hours copying information, chasing follow-ups, writing notes, or searching through old meetings and calls.
+      </p>
+
+      <div class="problem-list">
+        <div class="problem-item">Important details get lost in meetings, calls, voice notes, podcasts, and videos.</div>
+        <div class="problem-item">Teams spend too much time on repetitive admin, lead management, CRM updates, and follow-ups.</div>
+        <div class="problem-item">Your business has useful information everywhere, but no simple system to turn it into action.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: SOLUTION -->
+  <section id="solution">
+    <div class="container center">
+      <h2>Simple AI systems that save time and create momentum.</h2>
+      <p>
+        We build practical AI automation systems for your business, including transcription workflows that turn audio and video into clear outputs your team can actually use.
+      </p>
+
+      <div class="solution-grid">
+        <div class="solution-card">
+          <h3>AI Automation</h3>
+          <ul>
+            <li>Workflow automation</li>
+            <li>CRM and lead management</li>
+            <li>AI agents and assistants</li>
+            <li>Follow-up and task automation</li>
+          </ul>
+        </div>
+
+        <div class="solution-card">
+          <h3>AI Transcription</h3>
+          <ul>
+            <li>Meeting and call transcription</li>
+            <li>Summaries and action items</li>
+            <li>Podcast and video transcription</li>
+            <li>Searchable knowledge from conversations</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="calendly-wrap">
+          <div
+            class="calendly-inline-widget"
+            data-url="https://calendly.com/nadiaallawala/30min">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Azlaanops. AI Automation Agency.
+  </footer>
+
+  <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+</body>
+</html>
